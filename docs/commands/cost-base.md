@@ -197,14 +197,15 @@ is recorded.
 printed a table.
 
 > [!IMPORTANT]
-> **`SUPERFICIAL_LOSS_SUSPECT` is a flag only: the cost base and gain figures are
-> *not* adjusted for it.** By CRA rule, a superficial loss should be denied and added
-> back to the cost base of the units that caused it. This engine deliberately does not
-> do that: it tracks cost base the same way your broker does, matching Units, ACB and
-> Avg 1:1 against your account statements. If this flag fires, the realized loss shown
-> here is not the one CRA will actually allow - work out the adjustment yourself (or
-> with a tax preparer) before filing. This loss should not be reported on your return.
-> The flag marks that sale's own `Gain` with ⚠.
+> **`SUPERFICIAL_LOSS_SUSPECT` marks the sale's `Gain` with ⚠.** `folio acb`
+> reports the cost base and realized gain or loss before any superficial-loss adjustment.
+>
+> To review the flag, check whether you or an affiliated person bought or had a right
+> to buy the same or identical property from 30 calendar days before the sale through
+> 30 calendar days after it. Then check whether you or an affiliated person still owned
+> or had a right to buy the replacement property 30 calendar days after the sale.
+> Keep a record of the trades, quantities, and any resulting tax adjustment. See the
+> [CRA guidance on superficial losses](https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html).
 
 Two of these are deliberately narrower than they first appear:
 
